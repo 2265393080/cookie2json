@@ -1,6 +1,8 @@
 # Cookie转JSON转换器
 
 这是一个用于将Cookie字符串转换为指纹浏览器兼容的JSON格式的图形界面工具。
+<img width="2297" height="1573" alt="image" src="https://github.com/user-attachments/assets/5345c239-a8e4-4924-8cd9-aee32b99c81a" />
+
 
 ## 功能特性
 
